@@ -1,5 +1,9 @@
 import type { NextConfig } from "next";
 
+if (!process.env.BACKEND_URL) {
+  throw new Error("Missing required environment variable: BACKEND_URL");
+}
+
 const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
