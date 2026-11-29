@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "skills": {
+    "jj-commit": {
+      "source": "abhi-kr-2100/skills",
+      "sourceType": "github",
+      "skillPath": "skills/jj-commit/SKILL.md",
+      "computedHash": "43ee1f0840fccb6531ec4c81427d9ca99ca5976861daf9f4f857444ceb6e7b32"
+    }
+  }
+}
